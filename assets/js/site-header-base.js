@@ -331,13 +331,13 @@
 
     const heroTitle = document.querySelector('.hero h1');
     if (heroTitle) {
-      heroTitle.innerHTML = 'Senior Product Designer.<br>Design Systems &amp; AI Prototyping';
+      heroTitle.innerHTML = 'Senior UI/UX Designer bringing clarity to complex digital products through thoughtful design, scalable design systems and technical expertise.';
     }
 
-    document.title = 'Sophie Purewal — Senior Product Designer, Design Systems & AI Prototyping';
+    document.title = 'Sophie Purewal — Senior UI/UX Designer, Design Systems & AI Prototyping';
     const openGraphTitle = document.querySelector('meta[property="og:title"]');
     if (openGraphTitle) {
-      openGraphTitle.content = 'Sophie Purewal — Senior Product Designer, Design Systems & AI Prototyping';
+      openGraphTitle.content = 'Sophie Purewal — Senior UI/UX Designer, Design Systems & AI Prototyping';
     }
 
     const heroIntro = document.querySelector('.hero-intro');
