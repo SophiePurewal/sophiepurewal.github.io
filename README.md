@@ -50,4 +50,4 @@ local development server.
 ## Author
 
 Sophie Purewal  
-Senior Product and UI Designer# sophiepurewal.github.io
+Senior UI/UX Designer# sophiepurewal.github.io
