@@ -153,22 +153,3 @@
   else install();
 })();
 
-// Add a leaf-icon shortcut to the existing footer navigation, wherever it appears.
-(() => {
-  const installGardensFooterLink = () => {
-    const nav = document.querySelector('.portfolio-footer__nav');
-    if (!nav || nav.querySelector('a[href="/gardens.html"]')) return;
-    const a = document.createElement('a');
-    a.href = '/gardens.html';
-    a.className = 'footer-nav-link';
-    a.setAttribute('aria-label', 'Gardens and Horticulture');
-    a.title = 'Gardens & Horticulture';
-    a.dataset.tooltip = 'Gardens & Horticulture';
-    a.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V11m0 5C7 16 4 13.5 4 8c5 0 8 2.5 8 8Zm0-5c0-4.5 3-7 8-7 0 5-3 7-8 7Z" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"/></svg>';
-    const last = nav.querySelector('a[aria-label="Back to top"]');
-    if (last) last.before(a); else nav.append(a);
-  };
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', installGardensFooterLink, {once:true});
-  } else installGardensFooterLink();
-})();
