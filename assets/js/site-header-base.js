@@ -455,16 +455,6 @@
       menuToggle = homeLink;
     }
     const dropdownMenu = document.querySelector('#dropdown-menu');
-    // Gardens: append a real navigation link before binding existing menu handlers.
-    if (dropdownMenu && !dropdownMenu.querySelector('[href="/gardens.html"]')) {
-      const gardensLink = document.createElement('a');
-      gardensLink.href = '/gardens.html';
-      gardensLink.className = 'dropdown-link';
-      gardensLink.dataset.tooltip = 'Gardens & Horticulture';
-      gardensLink.setAttribute('aria-label', 'Gardens and Horticulture');
-      gardensLink.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V11m0 5C7 16 4 13.5 4 8c5 0 8 2.5 8 8Zm0-5c0-4.5 3-7 8-7 0 5-3 7-8 7Z" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"/></svg><span class="nav-link-label">Gardens &amp; Horticulture</span>';
-      dropdownMenu.append(gardensLink);
-    }
     const themeToggle = document.querySelector('.theme-toggle');
     const siteTitleHomeLink = document.querySelector('.site-title__home-link');
     const syncLogoLabel = () => {
